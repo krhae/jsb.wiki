@@ -2,4 +2,4 @@ Welcome to the jsb wiki!
 
 Objectives  
 Roadmap  
-Sprints  
+[Sprints] (https://github.com/krhae/jsb/wiki/Sprints)  
